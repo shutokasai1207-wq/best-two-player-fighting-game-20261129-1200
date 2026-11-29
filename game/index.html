@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ember Clash — Two-Player Fighting Game</title>
+<style>
+  html, body {
+    margin: 0;
+    padding: 0;
+    background: #14102a;
+    height: 100%;
+    overflow: hidden;
+    font-family: "Segoe UI", "Helvetica Neue", Arial, sans-serif;
+  }
+  #wrap {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    height: 100vh;
+    background: radial-gradient(ellipse at 50% 30%, #2a2150 0%, #14102a 70%);
+  }
+  canvas {
+    width: min(1280px, 100vw);
+    height: auto;
+    aspect-ratio: 16 / 9;
+    display: block;
+    border-radius: 6px;
+    box-shadow: 0 0 60px rgba(120, 80, 255, 0.25), 0 8px 40px rgba(0, 0, 0, 0.6);
+    background: #1b1740;
+    image-rendering: auto;
+  }
+  #hint {
+    position: fixed;
+    left: 0;
+    right: 0;
+    bottom: 8px;
+    text-align: center;
+    color: rgba(255, 255, 255, 0.45);
+    font-size: 12px;
+    letter-spacing: 0.04em;
+    pointer-events: none;
+  }
+</style>
+</head>
+<body>
+<div id="wrap">
+  <canvas id="game" width="1280" height="720"></canvas>
+</div>
+<div id="hint">P1: A/D move · W jump · S guard · F jab · G heavy · H fireball &nbsp;&nbsp;|&nbsp;&nbsp; P2: ←/→ move · ↑ jump · ↓ guard · K jab · L heavy · ; gale blade &nbsp;&nbsp;|&nbsp;&nbsp; R rematch</div>
+<script type="module" src="./src/main.js"></script>
+</body>
+</html>
